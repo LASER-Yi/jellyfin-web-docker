@@ -1,1 +1,1 @@
-"use strict";(self.webpackChunk=self.webpackChunk||[]).push([[5924],{95925:function(){}},function(n){n(95925)}]);
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([[5924],{18306:function(){}},function(n){n(18306)}]);
